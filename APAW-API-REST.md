@@ -27,7 +27,7 @@ Ejemplo:`GET /publisher/{2}`
 - Entrada:
    - Identificador de la publicación
 - Respuesta:
-   - `OK (200) {"id":2,"title":"Segunda publicación", "city":"Madrid", "date": "10/10/2017"}`   
+   - `OK (200) {"id":2,"title":"Segunda publicación", "city":"Madrid"}`   
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
@@ -37,18 +37,18 @@ Ejemplo:`GET /author/{1}/publisher`
 - Entrada:
    - Identificador del autor
 - Respuesta:
-   - `OK (200)  {{"id":1,"title":"Primera publicación","city":"Zaragoza","date":"08/10/2010"},
-{"id":2,"title":"Segunda publicación", "city":"Madrid", "date": "10/10/2017"}}`   
+   - `OK (200)  {{"id":1,"title":"Primera publicación","city":"Zaragoza"},
+{"id":2,"title":"Segunda publicación", "city":"Madrid"}}`   
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
-## Obtener la fecha de una publicación `GET /publisher/{id}/date`
-Ejemplo:`GET /publisher/{2}/date`
+## Obtener la fecha de una publicación `GET /publisher/{id}/city`
+Ejemplo:`GET /publisher/{2}/city`
 
 - Entrada:
    - Identificador de la publicación
 - Respuesta:
-   - `OK (200)  {"date":"08/10/2010"}`   
+   - `OK (200)  {"city":"Madrid"}`   
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
