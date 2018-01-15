@@ -31,14 +31,13 @@ Ejemplo:`GET /publisher/{2}`
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
-## Obtener la lista de publicaciones de un autor `GET /author/{id}/publisher`
-Ejemplo:`GET /author/{1}/publisher`
+## Obtener un autor `GET /author/{id}`
+Ejemplo:`GET /author/{1}`
 
 - Entrada:
    - Identificador del autor
 - Respuesta:
-   - `OK (200)  {{"id":1,"title":"Primera publicación","city":"Zaragoza"},
-{"id":2,"title":"Segunda publicación", "city":"Madrid"}}`   
+   - `OK (200)  {"id":1,"name":"Anton","language":"Frances"}`   
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
