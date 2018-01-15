@@ -8,13 +8,13 @@
 
 # API Rest
 
-## Crear una publicación `POST /publisher {id, title, city, date}`
+## Crear una publicación `POST /publisher {id, title, city}`
 >Admite varias veces la misma publicación, pero no llamadas sin publicación o con la publicación vacía
 
-Ejemplo:`POST /publisher {2, "Segunda publicación", "Madrid", "10/10/2017"}`
+Ejemplo:`POST /publisher {2, "Segunda publicación", "Madrid"}`
 
 - Entrada:
-   - Identificador, titulo, ciudad, fecha
+   - Identificador, titulo, ciudad
 - Respuesta:
    - `CREATED(201)`   
 - Respuesta sin publicación: 
