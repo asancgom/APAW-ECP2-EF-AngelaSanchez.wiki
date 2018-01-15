@@ -29,7 +29,7 @@ Ejemplo:`GET /publisher/{2}`
 - Respuesta:
    - `OK (200) {"id":2,"title":"Segunda publicación", "city":"Madrid", "date": "10/10/2017"}`   
 - Respuesta si id no existe, id no entero:
-   - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
+   - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
 ## Obtener la lista de publicaciones de un autor `GET /author/{id}/publisher`
 Ejemplo:`GET /author/{1}/publisher`
@@ -40,7 +40,7 @@ Ejemplo:`GET /author/{1}/publisher`
    - `OK (200)  {{"id":1,"title":"Primera publicación","city":"Zaragoza","date":"08/10/2010"},
 {"id":2,"title":"Segunda publicación", "city":"Madrid", "date": "10/10/2017"}}`   
 - Respuesta si id no existe, id no entero:
-   - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
+   - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
 ## Obtener la fecha de una publicación `GET /publisher/{id}/date`
 Ejemplo:`GET /publisher/{2}/date`
@@ -50,7 +50,7 @@ Ejemplo:`GET /publisher/{2}/date`
 - Respuesta:
    - `OK (200)  {"date":"08/10/2010"}`   
 - Respuesta si id no existe, id no entero:
-   - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
+   - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
 ## Obtener el número de publicaciones de un autor `GET /author/{id}/sum`
 >Si no hay publicaciones devuelve NaN
@@ -62,7 +62,7 @@ Ejemplo:`GET /author/{1}/sum`
 - Respuesta:
    - `OK (200)  {2}`   
 - Respuesta si id no existe, id no entero:
-   - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
+   - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
 
 ## Borrar una publicación `DELETE /publisher/{id}`
