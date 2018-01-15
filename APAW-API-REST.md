@@ -42,7 +42,7 @@ Ejemplo:`GET /author/{1}/publisher`
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
-## Obtener la fecha de una publicación `GET /publisher/{id}/city`
+## Obtener la ciudad de una publicación `GET /publisher/{id}/city`
 Ejemplo:`GET /publisher/{2}/city`
 
 - Entrada:
@@ -52,17 +52,17 @@ Ejemplo:`GET /publisher/{2}/city`
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
-## Obtener el número de publicaciones de un autor `GET /author/{id}/sum`
+## Crear un autor nuevo  `POST /author/{name, language}`
 >Si no hay publicaciones devuelve NaN
 
-Ejemplo:`GET /author/{1}/sum`
+Ejemplo:`POST /author/{"Antonio","Español"}`
 
 - Entrada:
-   - Identificador del autor
+   - Nombre e idioma del autor.
 - Respuesta:
-   - `OK (200)  {2}`   
+   - ` CREATED(201) `   
 - Respuesta si id no existe, id no entero:
-   - `BAD_REQUEST(400) {"error":"PublisherFieldInvalidException"} {"error":"RequestInvalidException"}` 
+   - `BAD_REQUEST(400) {"error":"AuthorFieldInvalidException"} {"error":"RequestInvalidException"}` 
 
 
 ## Borrar una publicación `DELETE /publisher/{id}`
